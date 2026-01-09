@@ -1,0 +1,83 @@
+html, 
+body { 
+  margin: 0; 
+  height: 100%; 
+  font-family: "Figtree", sans-serif;
+}
+
+body {
+  background-color: hsl(47, 88%, 63%);
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  margin: 0 auto;
+  padding: 1.5rem;
+
+  overflow: hidden;
+}
+
+.course-card { 
+  width: 100%;
+  max-width: 425px;
+  padding: 1.25rem;
+  min-height: 200px;
+  max-height: 700px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  box-sizing: border-box;
+  
+  border: solid black;
+  box-shadow: 12px 16px 0px 2px rgb(0, 0, 0);
+}
+
+.course-image { 
+  width: 100%; 
+  border-radius: 0.75rem; 
+  display: block; 
+}
+
+.course-card,
+.course-content,
+.course-image,
+.author {
+  background-color: hsl(0, 0%, 100%);
+  border-radius: 1.3rem;
+}
+
+.course-image {
+  width: 100%;
+}
+
+.badge {
+  background-color: hsl(47, 88%, 63%);
+  padding: .5rem;
+  width: 5rem;
+  font-size: 1.2rem;
+}
+
+.publish-date {
+  font-weight: 600;
+}
+
+.course-title {
+  line-height: 1.9;
+}
+
+.course-description {
+  line-height: 1.8;
+}
+
+.author {
+  display: flex;
+  gap: 1.3rem;
+}
+
+.author-name {
+  font-weight: 800;
+}
+
+.attribution {
+  margin: 1rem;
+  overflow: hidden;
+}
