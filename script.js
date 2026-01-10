@@ -10,6 +10,3 @@ card.addEventListener('mouseleave', () => {
   card.style.transform = 'translateY(0)';
   card.style.boxShadow = '12px 16px 0px 2px black';
 });
-
-
-
